@@ -1,0 +1,44 @@
+{
+  "document_type": "payslip",
+  "payslip": {
+    "employer_name": "Cape Coastal Retail",
+    "employee_name": "Tumelo Pretorius",
+    "employee_number": "EMP41358",
+    "pay_date": "2026-10-25",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "earnings": [
+      {
+        "name": "Basic Salary",
+        "amount": 44000.0
+      },
+      {
+        "name": "Travel Allowance",
+        "amount": 2000.0
+      }
+    ],
+    "deductions": [
+      {
+        "name": "PAYE",
+        "amount": 8189.75
+      },
+      {
+        "name": "UIF",
+        "amount": 177.12
+      },
+      {
+        "name": "Pension Fund",
+        "amount": 3450.0
+      },
+      {
+        "name": "Medical Aid",
+        "amount": 2890.0
+      }
+    ],
+    "gross_pay": 46000.0,
+    "total_deductions": 14706.87,
+    "net_pay": 31293.13
+  },
+  "bank_statement": null,
+  "issues": []
+}

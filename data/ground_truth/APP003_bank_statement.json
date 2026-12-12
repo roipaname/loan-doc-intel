@@ -1,0 +1,106 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Karoo Bank",
+    "account_holder": "Ravi van der Merwe",
+    "account_number_last4": "3728",
+    "statement_start": "2026-08-01",
+    "statement_end": "2026-08-31",
+    "opening_balance": 4321.46,
+    "closing_balance": 11053.45,
+    "transactions": [
+      {
+        "date": "2026-08-01",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -504.32,
+        "balance": 3817.14
+      },
+      {
+        "date": "2026-08-04",
+        "description": "Debit order - Gym",
+        "amount": -573.0,
+        "balance": 3244.14
+      },
+      {
+        "date": "2026-08-05",
+        "description": "Fuel - Petro Express",
+        "amount": -927.19,
+        "balance": 2316.95
+      },
+      {
+        "date": "2026-08-06",
+        "description": "Electricity prepaid",
+        "amount": -673.62,
+        "balance": 1643.33
+      },
+      {
+        "date": "2026-08-10",
+        "description": "Electricity prepaid",
+        "amount": -882.57,
+        "balance": 760.76
+      },
+      {
+        "date": "2026-08-12",
+        "description": "Debit order - Car insurance",
+        "amount": -771.19,
+        "balance": -10.43
+      },
+      {
+        "date": "2026-08-13",
+        "description": "Electricity prepaid",
+        "amount": -446.79,
+        "balance": -457.22
+      },
+      {
+        "date": "2026-08-14",
+        "description": "Fuel - Petro Express",
+        "amount": -754.5,
+        "balance": -1211.72
+      },
+      {
+        "date": "2026-08-17",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -2122.86,
+        "balance": -3334.58
+      },
+      {
+        "date": "2026-08-21",
+        "description": "Debit order - Gym",
+        "amount": -442.54,
+        "balance": -3777.12
+      },
+      {
+        "date": "2026-08-24",
+        "description": "Groceries - FreshMart",
+        "amount": -1780.17,
+        "balance": -5557.29
+      },
+      {
+        "date": "2026-08-25",
+        "description": "SALARY LIMPOPO AGRI CO-OP",
+        "amount": 17976.88,
+        "balance": 12419.59
+      },
+      {
+        "date": "2026-08-25",
+        "description": "Debit order - Gym",
+        "amount": -364.1,
+        "balance": 12055.49
+      },
+      {
+        "date": "2026-08-30",
+        "description": "Debit order - Car insurance",
+        "amount": -867.04,
+        "balance": 11188.45
+      },
+      {
+        "date": "2026-08-31",
+        "description": "Monthly account fee",
+        "amount": -135.0,
+        "balance": 11053.45
+      }
+    ]
+  },
+  "issues": []
+}

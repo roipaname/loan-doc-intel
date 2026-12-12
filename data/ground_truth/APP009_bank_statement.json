@@ -1,0 +1,148 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Baobab Bank",
+    "account_holder": "Zanele Mokoena",
+    "account_number_last4": "2538",
+    "statement_start": "2026-09-01",
+    "statement_end": "2026-09-30",
+    "opening_balance": 3402.49,
+    "closing_balance": 18477.82,
+    "transactions": [
+      {
+        "date": "2026-09-01",
+        "description": "ATM withdrawal",
+        "amount": -1469.59,
+        "balance": 1932.9
+      },
+      {
+        "date": "2026-09-02",
+        "description": "Card purchase - Pharmacy",
+        "amount": -589.87,
+        "balance": 1343.03
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Restaurant - Spur Grill",
+        "amount": -248.69,
+        "balance": 1094.34
+      },
+      {
+        "date": "2026-09-05",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -491.14,
+        "balance": 603.2
+      },
+      {
+        "date": "2026-09-06",
+        "description": "Groceries - FreshMart",
+        "amount": -1197.03,
+        "balance": -593.83
+      },
+      {
+        "date": "2026-09-08",
+        "description": "Debit order - Gym",
+        "amount": -291.04,
+        "balance": -884.87
+      },
+      {
+        "date": "2026-09-09",
+        "description": "Card purchase - Pharmacy",
+        "amount": -324.09,
+        "balance": -1208.96
+      },
+      {
+        "date": "2026-09-10",
+        "description": "Debit order - Cellphone contract",
+        "amount": -879.3,
+        "balance": -2088.26
+      },
+      {
+        "date": "2026-09-11",
+        "description": "Debit order - Gym",
+        "amount": -295.63,
+        "balance": -2383.89
+      },
+      {
+        "date": "2026-09-12",
+        "description": "Debit order - Gym",
+        "amount": -279.63,
+        "balance": -2663.52
+      },
+      {
+        "date": "2026-09-14",
+        "description": "Debit order - Cellphone contract",
+        "amount": -786.69,
+        "balance": -3450.21
+      },
+      {
+        "date": "2026-09-16",
+        "description": "Debit order - Car insurance",
+        "amount": -706.61,
+        "balance": -4156.82
+      },
+      {
+        "date": "2026-09-20",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -1074.87,
+        "balance": -5231.69
+      },
+      {
+        "date": "2026-09-22",
+        "description": "ATM withdrawal",
+        "amount": -1487.04,
+        "balance": -6718.73
+      },
+      {
+        "date": "2026-09-23",
+        "description": "ATM withdrawal",
+        "amount": -278.3,
+        "balance": -6997.03
+      },
+      {
+        "date": "2026-09-25",
+        "description": "SALARY HIGHVELD ENGINEERING WORKS",
+        "amount": 29082.2,
+        "balance": 22085.17
+      },
+      {
+        "date": "2026-09-25",
+        "description": "Debit order - Car insurance",
+        "amount": -1162.96,
+        "balance": 20922.21
+      },
+      {
+        "date": "2026-09-26",
+        "description": "Fuel - Petro Express",
+        "amount": -525.65,
+        "balance": 20396.56
+      },
+      {
+        "date": "2026-09-27",
+        "description": "Fuel - Petro Express",
+        "amount": -525.23,
+        "balance": 19871.33
+      },
+      {
+        "date": "2026-09-28",
+        "description": "ATM withdrawal",
+        "amount": -810.89,
+        "balance": 19060.44
+      },
+      {
+        "date": "2026-09-29",
+        "description": "Card purchase - Pharmacy",
+        "amount": -447.62,
+        "balance": 18612.82
+      },
+      {
+        "date": "2026-09-30",
+        "description": "Monthly account fee",
+        "amount": -135.0,
+        "balance": 18477.82
+      }
+    ]
+  },
+  "issues": []
+}

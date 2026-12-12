@@ -1,0 +1,44 @@
+{
+  "document_type": "payslip",
+  "payslip": {
+    "employer_name": "Kloof Logistics (Pty) Ltd",
+    "employee_name": "Ayesha Mokoena",
+    "employee_number": "EMP40495",
+    "pay_date": "2026-09-25",
+    "period_start": "2026-09-01",
+    "period_end": "2026-09-30",
+    "earnings": [
+      {
+        "name": "Basic Salary",
+        "amount": 32500.0
+      },
+      {
+        "name": "Travel Allowance",
+        "amount": 1500.0
+      }
+    ],
+    "deductions": [
+      {
+        "name": "PAYE",
+        "amount": 4630.48
+      },
+      {
+        "name": "UIF",
+        "amount": 177.12
+      },
+      {
+        "name": "Pension Fund",
+        "amount": 1950.0
+      },
+      {
+        "name": "Medical Aid",
+        "amount": 1450.0
+      }
+    ],
+    "gross_pay": 34000.0,
+    "total_deductions": 8207.6,
+    "net_pay": 25792.4
+  },
+  "bank_statement": null,
+  "issues": []
+}

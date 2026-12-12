@@ -1,0 +1,124 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Fynbos Mutual Bank",
+    "account_holder": "Johan van der Merwe",
+    "account_number_last4": "5292",
+    "statement_start": "2026-07-01",
+    "statement_end": "2026-07-31",
+    "opening_balance": 6175.88,
+    "closing_balance": 43191.91,
+    "transactions": [
+      {
+        "date": "2026-07-04",
+        "description": "Fuel - Petro Express",
+        "amount": -735.38,
+        "balance": 5440.5
+      },
+      {
+        "date": "2026-07-06",
+        "description": "Card purchase - Pharmacy",
+        "amount": -186.21,
+        "balance": 5254.29
+      },
+      {
+        "date": "2026-07-08",
+        "description": "Electricity prepaid",
+        "amount": -404.7,
+        "balance": 4849.59
+      },
+      {
+        "date": "2026-07-10",
+        "description": "Fuel - Petro Express",
+        "amount": -407.45,
+        "balance": 4442.14
+      },
+      {
+        "date": "2026-07-13",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -690.25,
+        "balance": 3751.89
+      },
+      {
+        "date": "2026-07-14",
+        "description": "Restaurant - Spur Grill",
+        "amount": -634.48,
+        "balance": 3117.41
+      },
+      {
+        "date": "2026-07-16",
+        "description": "Debit order - Cellphone contract",
+        "amount": -562.91,
+        "balance": 2554.5
+      },
+      {
+        "date": "2026-07-17",
+        "description": "Card purchase - Pharmacy",
+        "amount": -398.07,
+        "balance": 2156.43
+      },
+      {
+        "date": "2026-07-20",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -888.57,
+        "balance": 1267.86
+      },
+      {
+        "date": "2026-07-23",
+        "description": "Fuel - Petro Express",
+        "amount": -1111.77,
+        "balance": 156.09
+      },
+      {
+        "date": "2026-07-25",
+        "description": "SALARY PROTEA SOFTWARE SOLUTIONS",
+        "amount": 45698.61,
+        "balance": 45854.7
+      },
+      {
+        "date": "2026-07-25",
+        "description": "Card purchase - Pharmacy",
+        "amount": -394.51,
+        "balance": 45460.19
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Card purchase - Pharmacy",
+        "amount": -342.81,
+        "balance": 45117.38
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Groceries - FreshMart",
+        "amount": -574.6,
+        "balance": 44542.78
+      },
+      {
+        "date": "2026-07-29",
+        "description": "Card purchase - Pharmacy",
+        "amount": -102.93,
+        "balance": 44439.85
+      },
+      {
+        "date": "2026-07-30",
+        "description": "Debit order - Cellphone contract",
+        "amount": -682.27,
+        "balance": 43757.58
+      },
+      {
+        "date": "2026-07-31",
+        "description": "Monthly account fee",
+        "amount": -95.0,
+        "balance": 43662.58
+      },
+      {
+        "date": "2026-07-31",
+        "description": "Debit order - Gym",
+        "amount": -470.67,
+        "balance": 43191.91
+      }
+    ]
+  },
+  "issues": []
+}

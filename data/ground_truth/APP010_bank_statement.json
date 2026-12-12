@@ -1,0 +1,94 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Karoo Bank",
+    "account_holder": "Lerato Botha",
+    "account_number_last4": "0349",
+    "statement_start": "2026-08-01",
+    "statement_end": "2026-08-31",
+    "opening_balance": 2040.43,
+    "closing_balance": 14388.23,
+    "transactions": [
+      {
+        "date": "2026-08-04",
+        "description": "Debit order - Gym",
+        "amount": -425.1,
+        "balance": 1615.33
+      },
+      {
+        "date": "2026-08-09",
+        "description": "Debit order - Car insurance",
+        "amount": -1465.72,
+        "balance": 149.61
+      },
+      {
+        "date": "2026-08-15",
+        "description": "Groceries - FreshMart",
+        "amount": -1480.2,
+        "balance": -1330.59
+      },
+      {
+        "date": "2026-08-16",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -1698.47,
+        "balance": -3029.06
+      },
+      {
+        "date": "2026-08-18",
+        "description": "ATM withdrawal",
+        "amount": -766.65,
+        "balance": -3795.71
+      },
+      {
+        "date": "2026-08-19",
+        "description": "Cash deposit - branch",
+        "amount": 2489.79,
+        "balance": -1305.92
+      },
+      {
+        "date": "2026-08-21",
+        "description": "Electricity prepaid",
+        "amount": -566.65,
+        "balance": -1872.57
+      },
+      {
+        "date": "2026-08-24",
+        "description": "Debit order - Gym",
+        "amount": -365.29,
+        "balance": -2237.86
+      },
+      {
+        "date": "2026-08-25",
+        "description": "SALARY PROTEA SOFTWARE SOLUTIONS",
+        "amount": 19284.39,
+        "balance": 17046.53
+      },
+      {
+        "date": "2026-08-28",
+        "description": "Restaurant - Spur Grill",
+        "amount": -288.82,
+        "balance": 16757.71
+      },
+      {
+        "date": "2026-08-29",
+        "description": "Electricity prepaid",
+        "amount": -991.93,
+        "balance": 15765.78
+      },
+      {
+        "date": "2026-08-31",
+        "description": "Monthly account fee",
+        "amount": -115.0,
+        "balance": 15650.78
+      },
+      {
+        "date": "2026-08-31",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -1262.55,
+        "balance": 14388.23
+      }
+    ]
+  },
+  "issues": []
+}

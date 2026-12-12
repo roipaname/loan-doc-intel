@@ -1,0 +1,44 @@
+{
+  "document_type": "payslip",
+  "payslip": {
+    "employer_name": "Limpopo Agri Co-op",
+    "employee_name": "Ravi van der Merwe",
+    "employee_number": "EMP14117",
+    "pay_date": "2026-08-25",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "earnings": [
+      {
+        "name": "Basic Salary",
+        "amount": 23250.0
+      },
+      {
+        "name": "Travel Allowance",
+        "amount": 1500.0
+      }
+    ],
+    "deductions": [
+      {
+        "name": "PAYE",
+        "amount": 3289.75
+      },
+      {
+        "name": "UIF",
+        "amount": 177.12
+      },
+      {
+        "name": "Pension Fund",
+        "amount": 1856.25
+      },
+      {
+        "name": "Medical Aid",
+        "amount": 1450.0
+      }
+    ],
+    "gross_pay": 24750.0,
+    "total_deductions": 6773.12,
+    "net_pay": 17976.88
+  },
+  "bank_statement": null,
+  "issues": []
+}

@@ -1,0 +1,148 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Karoo Bank",
+    "account_holder": "Johan Mahlangu",
+    "account_number_last4": "1468",
+    "statement_start": "2026-08-01",
+    "statement_end": "2026-08-31",
+    "opening_balance": 1799.86,
+    "closing_balance": 17284.44,
+    "transactions": [
+      {
+        "date": "2026-08-01",
+        "description": "Card purchase - Pharmacy",
+        "amount": -379.41,
+        "balance": 1420.45
+      },
+      {
+        "date": "2026-08-03",
+        "description": "Debit order - Car insurance",
+        "amount": -668.4,
+        "balance": 752.05
+      },
+      {
+        "date": "2026-08-06",
+        "description": "Card purchase - Pharmacy",
+        "amount": -522.15,
+        "balance": 229.9
+      },
+      {
+        "date": "2026-08-08",
+        "description": "ATM withdrawal",
+        "amount": -1217.43,
+        "balance": -987.53
+      },
+      {
+        "date": "2026-08-09",
+        "description": "Electricity prepaid",
+        "amount": -829.22,
+        "balance": -1816.75
+      },
+      {
+        "date": "2026-08-10",
+        "description": "Cash deposit - branch",
+        "amount": 2184.13,
+        "balance": 367.38
+      },
+      {
+        "date": "2026-08-10",
+        "description": "Restaurant - Spur Grill",
+        "amount": -156.96,
+        "balance": 210.42
+      },
+      {
+        "date": "2026-08-11",
+        "description": "Debit order - Gym",
+        "amount": -292.22,
+        "balance": -81.8
+      },
+      {
+        "date": "2026-08-16",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -2420.59,
+        "balance": -2502.39
+      },
+      {
+        "date": "2026-08-17",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -1981.68,
+        "balance": -4484.07
+      },
+      {
+        "date": "2026-08-18",
+        "description": "ATM withdrawal",
+        "amount": -548.91,
+        "balance": -5032.98
+      },
+      {
+        "date": "2026-08-21",
+        "description": "Debit order - Gym",
+        "amount": -347.55,
+        "balance": -5380.53
+      },
+      {
+        "date": "2026-08-22",
+        "description": "ATM withdrawal",
+        "amount": -1068.65,
+        "balance": -6449.18
+      },
+      {
+        "date": "2026-08-23",
+        "description": "Debit order - Gym",
+        "amount": -590.38,
+        "balance": -7039.56
+      },
+      {
+        "date": "2026-08-24",
+        "description": "Debit order - Car insurance",
+        "amount": -919.34,
+        "balance": -7958.9
+      },
+      {
+        "date": "2026-08-25",
+        "description": "SALARY PROTEA SOFTWARE SOLUTIONS",
+        "amount": 30108.8,
+        "balance": 22149.9
+      },
+      {
+        "date": "2026-08-25",
+        "description": "Card purchase - Pharmacy",
+        "amount": -537.77,
+        "balance": 21612.13
+      },
+      {
+        "date": "2026-08-27",
+        "description": "Groceries - FreshMart",
+        "amount": -1147.45,
+        "balance": 20464.68
+      },
+      {
+        "date": "2026-08-28",
+        "description": "Debit order - Car insurance",
+        "amount": -1248.07,
+        "balance": 19216.61
+      },
+      {
+        "date": "2026-08-29",
+        "description": "Debit order - Car insurance",
+        "amount": -1221.55,
+        "balance": 17995.06
+      },
+      {
+        "date": "2026-08-31",
+        "description": "Monthly account fee",
+        "amount": -135.0,
+        "balance": 17860.06
+      },
+      {
+        "date": "2026-08-31",
+        "description": "Groceries - FreshMart",
+        "amount": -575.62,
+        "balance": 17284.44
+      }
+    ]
+  },
+  "issues": []
+}

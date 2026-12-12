@@ -1,0 +1,100 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Fynbos Mutual Bank",
+    "account_holder": "Ayesha Mokoena",
+    "account_number_last4": "3142",
+    "statement_start": "2026-09-01",
+    "statement_end": "2026-09-30",
+    "opening_balance": 3462.52,
+    "closing_balance": 11981.74,
+    "transactions": [
+      {
+        "date": "2026-09-02",
+        "description": "Debit order - Cellphone contract",
+        "amount": -718.88,
+        "balance": 2743.64
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Debit order - Cellphone contract",
+        "amount": -429.19,
+        "balance": 2314.45
+      },
+      {
+        "date": "2026-09-05",
+        "description": "Electricity prepaid",
+        "amount": -377.37,
+        "balance": 1937.08
+      },
+      {
+        "date": "2026-09-10",
+        "description": "Electricity prepaid",
+        "amount": -363.04,
+        "balance": 1574.04
+      },
+      {
+        "date": "2026-09-11",
+        "description": "ATM withdrawal",
+        "amount": -1351.09,
+        "balance": 222.95
+      },
+      {
+        "date": "2026-09-12",
+        "description": "Debit order - Car insurance",
+        "amount": -1234.11,
+        "balance": -1011.16
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Debit order - Car insurance",
+        "amount": -1295.76,
+        "balance": -2306.92
+      },
+      {
+        "date": "2026-09-17",
+        "description": "Debit order - Gym",
+        "amount": -504.27,
+        "balance": -2811.19
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Restaurant - Spur Grill",
+        "amount": -345.4,
+        "balance": -3156.59
+      },
+      {
+        "date": "2026-09-22",
+        "description": "Debit order - Cellphone contract",
+        "amount": -620.48,
+        "balance": -3777.07
+      },
+      {
+        "date": "2026-09-23",
+        "description": "Debit order - Gym",
+        "amount": -401.78,
+        "balance": -4178.85
+      },
+      {
+        "date": "2026-09-25",
+        "description": "SALARY KLOOF LOGISTICS",
+        "amount": 17792.4,
+        "balance": 13613.55
+      },
+      {
+        "date": "2026-09-30",
+        "description": "Monthly account fee",
+        "amount": -95.0,
+        "balance": 13518.55
+      },
+      {
+        "date": "2026-09-30",
+        "description": "Groceries - FreshMart",
+        "amount": -1536.81,
+        "balance": 11981.74
+      }
+    ]
+  },
+  "issues": []
+}

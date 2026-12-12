@@ -1,0 +1,142 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Baobab Bank",
+    "account_holder": "Kagiso Naidoo",
+    "account_number_last4": "9457",
+    "statement_start": "2026-07-01",
+    "statement_end": "2026-07-31",
+    "opening_balance": 13504.08,
+    "closing_balance": 6951.1,
+    "transactions": [
+      {
+        "date": "2026-07-01",
+        "description": "Debit order - Car insurance",
+        "amount": -1200.24,
+        "balance": 12303.84
+      },
+      {
+        "date": "2026-07-02",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -2233.51,
+        "balance": 10070.33
+      },
+      {
+        "date": "2026-07-03",
+        "description": "ATM withdrawal",
+        "amount": -1174.32,
+        "balance": 8896.01
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Debit order - Cellphone contract",
+        "amount": -885.72,
+        "balance": 8010.29
+      },
+      {
+        "date": "2026-07-08",
+        "description": "Restaurant - Spur Grill",
+        "amount": -580.31,
+        "balance": 7429.98
+      },
+      {
+        "date": "2026-07-09",
+        "description": "Debit order - Car insurance",
+        "amount": -840.13,
+        "balance": 6589.85
+      },
+      {
+        "date": "2026-07-11",
+        "description": "Groceries - FreshMart",
+        "amount": -1609.1,
+        "balance": 4980.75
+      },
+      {
+        "date": "2026-07-12",
+        "description": "Debit order - Gym",
+        "amount": -389.86,
+        "balance": 4590.89
+      },
+      {
+        "date": "2026-07-15",
+        "description": "Debit order - Car insurance",
+        "amount": -958.62,
+        "balance": 3632.27
+      },
+      {
+        "date": "2026-07-16",
+        "description": "Fuel - Petro Express",
+        "amount": -1173.51,
+        "balance": 2458.76
+      },
+      {
+        "date": "2026-07-17",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -1119.26,
+        "balance": 1339.5
+      },
+      {
+        "date": "2026-07-19",
+        "description": "Groceries - FreshMart",
+        "amount": -605.71,
+        "balance": 733.79
+      },
+      {
+        "date": "2026-07-21",
+        "description": "Card purchase - Pharmacy",
+        "amount": -99.89,
+        "balance": 633.9
+      },
+      {
+        "date": "2026-07-23",
+        "description": "Restaurant - Spur Grill",
+        "amount": -390.02,
+        "balance": 243.88
+      },
+      {
+        "date": "2026-07-25",
+        "description": "SALARY CAPE COASTAL RETAIL",
+        "amount": 9334.91,
+        "balance": 9578.79
+      },
+      {
+        "date": "2026-07-25",
+        "description": "ATM withdrawal",
+        "amount": -447.1,
+        "balance": 9131.69
+      },
+      {
+        "date": "2026-07-26",
+        "description": "Electricity prepaid",
+        "amount": -301.35,
+        "balance": 8830.34
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Debit order - Car insurance",
+        "amount": -927.8,
+        "balance": 7902.54
+      },
+      {
+        "date": "2026-07-29",
+        "description": "Restaurant - Spur Grill",
+        "amount": -492.74,
+        "balance": 7409.8
+      },
+      {
+        "date": "2026-07-31",
+        "description": "Monthly account fee",
+        "amount": -115.0,
+        "balance": 7294.8
+      },
+      {
+        "date": "2026-07-31",
+        "description": "Card purchase - Pharmacy",
+        "amount": -343.7,
+        "balance": 6951.1
+      }
+    ]
+  },
+  "issues": []
+}

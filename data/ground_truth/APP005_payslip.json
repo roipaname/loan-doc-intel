@@ -1,0 +1,40 @@
+{
+  "document_type": "payslip",
+  "payslip": {
+    "employer_name": "Cape Coastal Retail",
+    "employee_name": "Kagiso Naidoo",
+    "employee_number": "EMP15482",
+    "pay_date": "2026-07-25",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "earnings": [
+      {
+        "name": "Basic Salary",
+        "amount": 13750.0
+      }
+    ],
+    "deductions": [
+      {
+        "name": "PAYE",
+        "amount": 1146.34
+      },
+      {
+        "name": "UIF",
+        "amount": 137.5
+      },
+      {
+        "name": "Pension Fund",
+        "amount": 1031.25
+      },
+      {
+        "name": "Medical Aid",
+        "amount": 2100.0
+      }
+    ],
+    "gross_pay": 13750.0,
+    "total_deductions": 4415.09,
+    "net_pay": 9334.91
+  },
+  "bank_statement": null,
+  "issues": []
+}

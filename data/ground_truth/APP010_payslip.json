@@ -1,0 +1,36 @@
+{
+  "document_type": "payslip",
+  "payslip": {
+    "employer_name": "Protea Software Solutions",
+    "employee_name": "Lerato Botha",
+    "employee_number": "EMP28643",
+    "pay_date": "2026-08-25",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "earnings": [
+      {
+        "name": "Basic Salary",
+        "amount": 25750.0
+      }
+    ],
+    "deductions": [
+      {
+        "name": "PAYE",
+        "amount": 4188.49
+      },
+      {
+        "name": "UIF",
+        "amount": 177.12
+      },
+      {
+        "name": "Medical Aid",
+        "amount": 2100.0
+      }
+    ],
+    "gross_pay": 25750.0,
+    "total_deductions": 6465.61,
+    "net_pay": 19284.39
+  },
+  "bank_statement": null,
+  "issues": []
+}

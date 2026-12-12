@@ -1,0 +1,44 @@
+{
+  "document_type": "payslip",
+  "payslip": {
+    "employer_name": "Cape Coastal Retail",
+    "employee_name": "Precious Smith",
+    "employee_number": "EMP10053",
+    "pay_date": "2026-10-25",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "earnings": [
+      {
+        "name": "Basic Salary",
+        "amount": 53500.0
+      },
+      {
+        "name": "Travel Allowance",
+        "amount": 2000.0
+      },
+      {
+        "name": "Overtime",
+        "amount": 2793.75
+      }
+    ],
+    "deductions": [
+      {
+        "name": "PAYE",
+        "amount": 10368.18
+      },
+      {
+        "name": "UIF",
+        "amount": 177.12
+      },
+      {
+        "name": "Medical Aid",
+        "amount": 2890.0
+      }
+    ],
+    "gross_pay": 58293.75,
+    "total_deductions": 13435.3,
+    "net_pay": 44858.45
+  },
+  "bank_statement": null,
+  "issues": []
+}

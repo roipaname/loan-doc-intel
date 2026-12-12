@@ -1,0 +1,82 @@
+{
+  "document_type": "bank_statement",
+  "payslip": null,
+  "bank_statement": {
+    "bank_name": "Baobab Bank",
+    "account_holder": "Precious Smith",
+    "account_number_last4": "5041",
+    "statement_start": "2026-10-01",
+    "statement_end": "2026-10-31",
+    "opening_balance": 11829.23,
+    "closing_balance": 50460.57,
+    "transactions": [
+      {
+        "date": "2026-10-02",
+        "description": "Debit order - Gym",
+        "amount": -426.86,
+        "balance": 11402.37
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Debit order - Gym",
+        "amount": -567.49,
+        "balance": 10834.88
+      },
+      {
+        "date": "2026-10-07",
+        "description": "ATM withdrawal",
+        "amount": -635.74,
+        "balance": 10199.14
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Debit order - Car insurance",
+        "amount": -732.62,
+        "balance": 9466.52
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Debit order - Gym",
+        "amount": -494.51,
+        "balance": 8972.01
+      },
+      {
+        "date": "2026-10-14",
+        "description": "ATM withdrawal",
+        "amount": -452.77,
+        "balance": 8519.24
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Debit order - Car insurance",
+        "amount": -732.81,
+        "balance": 7786.43
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Online purchase - TakeAlot Store",
+        "amount": -1268.46,
+        "balance": 6517.97
+      },
+      {
+        "date": "2026-10-25",
+        "description": "SALARY CAPE COASTAL RETAIL",
+        "amount": 44858.45,
+        "balance": 51376.42
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Debit order - Cellphone contract",
+        "amount": -780.85,
+        "balance": 50595.57
+      },
+      {
+        "date": "2026-10-31",
+        "description": "Monthly account fee",
+        "amount": -135.0,
+        "balance": 50460.57
+      }
+    ]
+  },
+  "issues": []
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "applicant_id": "APP001",
+    "name": "Ayesha Mokoena",
+    "employer": "Kloof Logistics (Pty) Ltd",
+    "payslip": "APP001_payslip.pdf",
+    "payslip_layout": "A",
+    "bank_statement": "APP001_bank_statement.pdf",
+    "payslip_net_pay": 25792.4,
+    "deposited_net_pay": 17792.4,
+    "tampered": true
+  },
+  {
+    "applicant_id": "APP002",
+    "name": "Lerato Mokoena",
+    "employer": "Cape Coastal Retail",
+    "payslip": "APP002_payslip.pdf",
+    "payslip_layout": "B",
+    "bank_statement": "APP002_bank_statement.pdf",
+    "payslip_net_pay": 48613.41,
+    "deposited_net_pay": 36613.41,
+    "tampered": true
+  },
+  {
+    "applicant_id": "APP003",
+    "name": "Ravi van der Merwe",
+    "employer": "Limpopo Agri Co-op",
+    "payslip": "APP003_payslip.pdf",
+    "payslip_layout": "A",
+    "bank_statement": "APP003_bank_statement.pdf",
+    "payslip_net_pay": 17976.88,
+    "deposited_net_pay": 17976.88,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP004",
+    "name": "Johan van der Merwe",
+    "employer": "Protea Software Solutions",
+    "payslip": "APP004_payslip.pdf",
+    "payslip_layout": "B",
+    "bank_statement": "APP004_bank_statement.pdf",
+    "payslip_net_pay": 45698.61,
+    "deposited_net_pay": 45698.61,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP005",
+    "name": "Kagiso Naidoo",
+    "employer": "Cape Coastal Retail",
+    "payslip": "APP005_payslip.pdf",
+    "payslip_layout": "B",
+    "bank_statement": "APP005_bank_statement.pdf",
+    "payslip_net_pay": 9334.91,
+    "deposited_net_pay": 9334.91,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP006",
+    "name": "Precious Smith",
+    "employer": "Cape Coastal Retail",
+    "payslip": "APP006_payslip.pdf",
+    "payslip_layout": "A",
+    "bank_statement": "APP006_bank_statement.pdf",
+    "payslip_net_pay": 44858.45,
+    "deposited_net_pay": 44858.45,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP007",
+    "name": "Tumelo Pretorius",
+    "employer": "Cape Coastal Retail",
+    "payslip": "APP007_payslip.pdf",
+    "payslip_layout": "B",
+    "bank_statement": "APP007_bank_statement.pdf",
+    "payslip_net_pay": 31293.13,
+    "deposited_net_pay": 31293.13,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP008",
+    "name": "Johan Mahlangu",
+    "employer": "Protea Software Solutions",
+    "payslip": "APP008_payslip.pdf",
+    "payslip_layout": "B",
+    "bank_statement": "APP008_bank_statement.pdf",
+    "payslip_net_pay": 30108.8,
+    "deposited_net_pay": 30108.8,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP009",
+    "name": "Zanele Mokoena",
+    "employer": "Highveld Engineering Works",
+    "payslip": "APP009_payslip.pdf",
+    "payslip_layout": "A",
+    "bank_statement": "APP009_bank_statement.pdf",
+    "payslip_net_pay": 29082.2,
+    "deposited_net_pay": 29082.2,
+    "tampered": false
+  },
+  {
+    "applicant_id": "APP010",
+    "name": "Lerato Botha",
+    "employer": "Protea Software Solutions",
+    "payslip": "APP010_payslip.pdf",
+    "payslip_layout": "B",
+    "bank_statement": "APP010_bank_statement.pdf",
+    "payslip_net_pay": 19284.39,
+    "deposited_net_pay": 19284.39,
+    "tampered": false
+  }
+]
