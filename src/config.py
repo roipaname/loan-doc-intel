@@ -1,0 +1,56 @@
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+from loguru import logger
+
+# ==========================================
+# PROJECT PATHS
+# ==========================================
+
+ROOT = Path(__file__).resolve().parents[1]
+load_dotenv(ROOT / ".env")
+
+DATA_DIR = ROOT / "data"
+DOCS_DIR = DATA_DIR / "documents"  # generated PDFs (the "uploads")
+TRUTH_DIR = DATA_DIR / "ground_truth"  # the correct answer for every document
+EXTRACTED_DIR = DATA_DIR / "extracted"  # what Claude extracted
+MANIFEST = DATA_DIR / "manifest.json"  # one entry per applicant
+LOG_DIR = ROOT / "logs"
+
+for directory in [DATA_DIR, DOCS_DIR, TRUTH_DIR, EXTRACTED_DIR, LOG_DIR]:
+    directory.mkdir(parents=True, exist_ok=True)
+
+
+# ==========================================
+# LOGGING
+# ==========================================
+
+logger.remove()
+logger.add(
+    lambda m: print(m, end=""), level=os.getenv("LOG_LEVEL", "INFO"), colorize=True
+)
+logger.add(LOG_DIR / "app.log", rotation="10 MB", retention="7 days", level="DEBUG")
+
+# ==========================================
+# CLAUDE
+# ==========================================
+
+ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
+if not ANTHROPIC_API_KEY:
+    raise ValueError("ANTHROPIC_API_KEY is empty")
+
+CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
+MAX_OUTPUT_TOKENS = int(
+    os.getenv("MAX_OUTPUT_TOKENS", "4096")
+)  # statements have many lines
+
+
+# ==========================================
+# SYNTHETIC DATA
+# ==========================================
+
+SEED = int(os.getenv("SEED", "42"))  # same seed → same documents
+TAMPER_RATE = float(
+    os.getenv("TAMPER_RATE", "0.2")
+)  # share of applicants with a doctored payslip
