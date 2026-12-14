@@ -54,3 +54,21 @@ SEED = int(os.getenv("SEED", "42"))  # same seed → same documents
 TAMPER_RATE = float(
     os.getenv("TAMPER_RATE", "0.2")
 )  # share of applicants with a doctored payslip
+
+
+# ==========================================
+# VERIFICATION (Phase 2)
+# ==========================================
+
+from datetime import date as _date  # noqa: E402
+
+VERIFIED_DIR = DATA_DIR / "verification"
+VERIFIED_DIR.mkdir(parents=True, exist_ok=True)
+FILE_IDS = (
+    DATA_DIR / "file_ids.json"
+)  # local map: PDF → Files API id (never trust ids from users)
+
+USE_FILES_API = os.getenv("USE_FILES_API", "true").lower() == "true"
+APPLICATION_DATE = _date.fromisoformat(os.getenv("APPLICATION_DATE", "2026-12-01"))
+MAX_DOC_AGE_DAYS = int(os.getenv("MAX_DOC_AGE_DAYS", "90"))  # Fynbos KYC policy
+AMOUNT_TOLERANCE = float(os.getenv("AMOUNT_TOLERANCE", "1.00"))  # rand; rounding slack

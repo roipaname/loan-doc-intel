@@ -12,3 +12,7 @@ wheels/
 .env
 logs/
 data/extracted/
+data/file_ids.json
+data/verification/
+data/file_ids.json
+data/verification/
