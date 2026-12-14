@@ -1,12 +1,11 @@
 """PDF in, validated structured data out.
 
-    PDF ──base64──▶ Claude (vision + text layer) ──structured output──▶ DocumentExtraction (Pydantic)
+    PDF ──file_id (Files API) or base64──▶ Claude (vision + text layer) ──structured output──▶ DocumentExtraction (Pydantic)
 
 Claude receives each PDF page twice: as an image AND as extracted text. That's why it
 can read scanned documents (Phase 3) as well as born-digital ones.
 """
 
-import base64
 import time
 from dataclasses import dataclass
 from functools import lru_cache
@@ -18,6 +17,7 @@ from pydantic import ValidationError
 
 from src.config import CLAUDE_MODEL, MAX_OUTPUT_TOKENS
 from src.extraction.prompts import SYSTEM_PROMPT, USER_PROMPT
+from src.files_api import document_block
 from src.schemas import DocumentExtraction
 
 
@@ -41,14 +41,6 @@ def get_client() -> anthropic.Anthropic:
     return anthropic.Anthropic()
 
 
-def pdf_block(path: Path) -> dict:
-    data = base64.standard_b64encode(path.read_bytes()).decode("utf-8")
-    return {
-        "type": "document",
-        "source": {"type": "base64", "media_type": "application/pdf", "data": data},
-    }
-
-
 def extract_document(path: Path) -> ExtractionResult:
     start = time.perf_counter()
     try:
@@ -59,7 +51,10 @@ def extract_document(path: Path) -> ExtractionResult:
             messages=[
                 {
                     "role": "user",
-                    "content": [pdf_block(path), {"type": "text", "text": USER_PROMPT}],
+                    "content": [
+                        document_block(path),
+                        {"type": "text", "text": USER_PROMPT},
+                    ],
                 }
             ],
             output_format=DocumentExtraction,  # the API enforces this schema; parse() validates it
