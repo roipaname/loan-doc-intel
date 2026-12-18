@@ -72,3 +72,26 @@ USE_FILES_API = os.getenv("USE_FILES_API", "true").lower() == "true"
 APPLICATION_DATE = _date.fromisoformat(os.getenv("APPLICATION_DATE", "2026-12-01"))
 MAX_DOC_AGE_DAYS = int(os.getenv("MAX_DOC_AGE_DAYS", "90"))  # Fynbos KYC policy
 AMOUNT_TOLERANCE = float(os.getenv("AMOUNT_TOLERANCE", "1.00"))  # rand; rounding slack
+
+
+# ==========================================
+# EVALUATION + SCALE (Phase 3)
+# ==========================================
+
+SCANNED_DIR = (
+    DATA_DIR / "documents_scanned"
+)  # phone-photo versions of the same documents
+RUNS_DIR = DATA_DIR / "runs"  # one folder per extraction run (model × set × mode)
+EVAL_DIR = DATA_DIR / "eval"
+for directory in [SCANNED_DIR, RUNS_DIR, EVAL_DIR]:
+    directory.mkdir(parents=True, exist_ok=True)
+
+MODELS = {"sonnet": "claude-sonnet-5-5", "haiku": "claude-haiku-5-5"}
+
+# USD per million tokens, STANDARD (non-batch) prices. Batch = 50% of these.
+# Check https://platform.claude.com/docs/en/about-claude/pricing before quoting numbers.
+PRICES = {
+    "claude-sonnet-5-5": {"input": 2.00, "output": 10.00},
+    "claude-haiku-5-5": {"input": 0.10, "output": 0.50},
+}
+BATCH_DISCOUNT = 0.5
